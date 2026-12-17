@@ -10,7 +10,7 @@ Requires Node.js 20.3 or newer.
 
 ```sh
 npm install
-npm run dev       # http://localhost:4321/nemisig-2027/
+npm run dev       # http://localhost:4321/
 npm run build     # output in dist/
 ```
 
@@ -29,7 +29,8 @@ Values left as `''` in `site.ts` show a "to be announced" note on the site.
 ## Deployment
 
 Every push to `main` in [nemisig/nemisig-2027](https://github.com/nemisig/nemisig-2027)
-deploys the site to https://nemisig.github.io/nemisig-2027/ via `.github/workflows/deploy.yml`.
+deploys the site via `.github/workflows/deploy.yml`. GitHub Pages uses the custom domain
+`2027.nemisig.net`, which requires a DNS CNAME pointing to `nemisig.github.io`.
 
 ## Credits
 
