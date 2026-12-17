@@ -43,7 +43,7 @@ HEVC, and H.264 (the browser picks the best one).
 The photos in the "Past photos" section (`public/media/2017/`) are also from the NEMISIG 2017 website, resized to
 1200 px wide. To change them, edit the `photos` list at the top of `src/pages/index.astro`.
 
-The venue photos and campus map (`public/media/venue/`) come from the University of Rochester: the Morey 321 view
+The organizers provided the Gavett Audio Studio photo. The Morey and Rettner photos and campus map (`public/media/venue/`) come from the University of Rochester: the Morey 321 view
 is taken from the 360° panorama on the room's
 [Event and Classroom Management page](https://www.rochester.edu/college/ecm/ems-support/morey-321.html), the
 atrium photo from the [Rettner Hall site](https://www.rochester.edu/college/rettnerhall/facilities/atrium.html),

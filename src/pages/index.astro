@@ -9,7 +9,7 @@ const highlights = [
   { title: 'Keynote', text: 'An invited talk by a researcher in the field.' },
   { title: 'Poster session', text: 'Present finished work or work in progress and get early feedback.', href: 'registration/' },
   { title: 'Breakout discussions', text: 'Small-group discussions on topics proposed by attendees.' },
-  { title: 'NEMIJam', text: 'Bring an instrument or just listen at our evening jam session. Location TBD.' },
+  { title: 'NEMIJam', text: 'Join us at Gavett Audio Studio for an evening jam session. Bring an instrument or come listen.' },
   { title: 'HAMR', text: 'A hackathon for audio and music research on February 6–7, following NEMISIG.', href: 'hamr/' },
 ];
 
@@ -25,7 +25,7 @@ const photos = [
 
 const committee = [
   { role: 'General Chair', people: ['Zhiyao Duan'] },
-  { role: 'NEMIJam Chair', people: ['Baotong Tian'] },
+  { role: 'NEMIJam Co-Chairs', people: ['Baotong Tian', 'Stephen Roessner'] },
   { role: 'HAMR Co-Chairs', people: ['Xingjian Du', 'Mingyang Yao'] },
   { role: 'Webmaster', people: ['Mingyang Yao'] },
   { role: 'Principal Photographer', people: ['Xingjian Du'] },
@@ -47,6 +47,12 @@ const venues = [
     file: 'rettner-atrium',
     alt: 'People gathered in the three-story Rettner Hall Atrium beside its staircase',
     href: 'https://www.rochester.edu/college/rettnerhall/facilities/atrium.html',
+  },
+  {
+    name: 'Gavett Audio Studio',
+    file: 'gavett-audio-studio',
+    alt: 'Drum kit, guitars, amplifiers, and a grand piano in Gavett Audio Studio',
+    href: url('media/venue/gavett-audio-studio.jpg'),
   },
 ];
 
@@ -100,7 +106,7 @@ const { keynote } = site;
         <dt>Date</dt>
         <dd>{site.date}</dd>
         <dt>Venue</dt>
-        <dd>Morey 321<br />Rettner Hall Atrium<br /><a href={url('travel/#getting-to-campus')}>Maps and directions</a></dd>
+        <dd>Morey 321<br />Rettner Hall Atrium<br />Gavett Audio Studio<br /><a href={url('travel/#getting-to-campus')}>Maps and directions</a></dd>
         <dt>HAMR</dt>
         <dd>{site.hamr.dates || <span class="tba">Dates to be announced</span>}<br /><a href={url('hamr/')}>About the hackathon</a></dd>
         <dt>{site.winterfest.name}</dt>
@@ -145,8 +151,8 @@ const { keynote } = site;
       <h2>Venue</h2>
       <p class="section-intro">
         Most Friday events and the weekend HAMR hackathon take place in Morey 321. Lunch and the poster session
-        are next door in the Rettner Hall Atrium. See
-        the <a href={url('travel/')}>Travel</a> page for maps and directions.
+        are next door in the Rettner Hall Atrium. NEMIJam takes place at Gavett Audio Studio on Friday evening.
+        See the <a href={url('travel/')}>Travel</a> page for maps and directions.
       </p>
       <div class="venues">
         {venues.map((v) => (
